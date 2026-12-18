@@ -5,3 +5,11 @@ game/doom/
 # Build files
 
 build/
+
+# Agent context
+CONTEXT.md
+
+# DOOM runtime config & savegames
+.default.cfg
+default.cfg
+.savegame/
